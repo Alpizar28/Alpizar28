@@ -1,126 +1,97 @@
-# Hi, I'm Jose Pablo Alpizar 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-readme-banner-dark-1280x320.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-readme-banner-light-1280x320.png">
+    <img alt="Jose Pablo Alpizar — Curious about computers. Driven to build. | alpizar.dev" src="./assets/github-readme-banner-light-1280x320.png" width="100%">
+  </picture>
+</p>
 
-### Computer Engineering Student | Co‑Founder @ Jokem Tech | From Ideas to Products with AI
-
-<sub>Cartago, Costa Rica 🇨🇷</sub>
-
-**Co‑Founder at [Jokem Tech](https://jokem.tech)** · [View my portfolio → alpizar.dev](https://alpizar.dev)
-
-## Profile
-
-- 📍 Based in Costa Rica.
-- 🎓 Studying Computer Engineering at Tecnológico de Costa Rica.
-- 🌱 Interested in full-stack development, AI-powered products, and automation.
-- ✉️ Reach me at [jpablo2807xd@gmail.com](mailto:jpablo2807xd@gmail.com).
-
-## About
-
-My interest in technology started with Minecraft.
-
-At first, it was just a game. Then it became curiosity: how servers worked, how computers handled worlds, how hardware affected performance, and how different pieces of technology connected behind the scenes. That curiosity eventually led me to Computer Engineering.
-
-Today, my focus is on software development, full-stack applications, AI-assisted workflows, and digital products. What I enjoy most is taking an idea and turning it into something real: defining the concept, planning the product, choosing the right technologies, building it, testing it, and improving it.
-
-AI has become a key part of the way I work. I use it to explore ideas, compare tools, speed up development, test different approaches, and learn faster. I’ve tried different AI tools, development environments, and language models because I like understanding what each one does best and how they can be used in real projects.
-
-What motivates me most is that today, with the right tools, a single person can build things that once required entire teams. I love exploring new ideas and turning them into real products that people can use, improve, and learn from.
-
-Right now, I’m combining my university studies with the development of real projects through Jokem, always looking for ways to learn, build, and turn ideas into useful products.
-
-## Experience
-
-- **Junior Software Engineer · TEC Emprende Lab** *(Jul. 2025 – Present)* — System architecture and full-stack development for internal platforms.
-- **Co‑Owner · [Jokem Technologies](https://jokem.tech)** *(Jun. 2025 – Present)* — Digital systems, AI-powered automation, and process integration.
-- **Electoral Prosecutor · Tecnológico de Costa Rica** *(Sep. 2025 – Present)* — Student election process organization and oversight, with an emphasis on leadership, ethics, teamwork, and decision-making.
-
-## Education & Certifications
-
-- **Computer Engineering** · Tecnológico de Costa Rica *(Feb. 2024 – Aug. 2029)*
-- **Web Services Fundamentals: Build Your Mini Social Network** · Tecnológico de Costa Rica — Credential `2025-DS-02-036`
-- **Introduction to Cybersecurity** · Tecnológico de Costa Rica — Credential `2025-DS-12-034`
-
-## Technologies
-
-<div>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Typescript.svg"><img alt="TypeScript" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Typescript.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Python.svg"><img alt="Python" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Python.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/C%2B%2B.svg"><img alt="C++" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/C%2B%2B.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/C%23.svg"><img alt="C#" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/C%23.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/NextJS.svg"><img alt="Next.js" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/NextJS.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/React.svg"><img alt="React" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/React.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/TailwindCSS.svg"><img alt="Tailwind CSS" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/TailwindCSS.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/PostgreSQL.svg"><img alt="PostgreSQL" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/PostgreSQL.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Supabase.svg"><img alt="Supabase" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Supabase.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Firebase.svg"><img alt="Firebase" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Firebase.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Docker.svg"><img alt="Docker" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Docker.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Playwright.svg"><img alt="Playwright" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Playwright.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/OpenAI.svg"><img alt="OpenAI" width="48" height="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/OpenAI.svg"></picture>
-</div>
-
-**Also working with:** `Git` · `GitHub Actions` · `SQLite` · `Vite` · `Coolify`
-
-## Featured Projects
-
-### 🌾 [AgroOS](https://agro.alpizar.dev)
-**Rice production management platform.** Centralizes production costs by field and cycle, historical pricing, expenses, auditing, comparisons, and exportable reports. Includes role-based access for administrative and operational users.
-
-`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL` · `RLS` · `Tailwind CSS` · `Coolify`
-
-### ⚽ [CambiaFiguritas](https://cambiafiguritas.web.app)
-**App for Panini World Cup 2026 album collectors.** Manage a digital album, track missing and duplicate stickers, visualize progress, and find nearby people to trade with. It has reached **2.5K+ visitors**, **3.5K visits**, and nearly **10K page views**.
-
-`TypeScript` · `Firebase Auth` · `Firestore` · `Cloud Functions` · `FCM` · `PWA`
-
-[View source on GitHub →](https://github.com/Alpizar28/CambiaFiguritas)
-
-### 🍕 Los Olivos POS
-**Restaurant point-of-sale system.** Touch-first cashier flow, kitchen display, a 98-product catalog, role-based order management, and sales reporting. Built for a real-world operation.
-
-`Next.js` · `TypeScript` · `Supabase Auth` · `PostgreSQL` · `Playwright`
-
-### 🎓 [StudyOS](https://study.alpizar.dev)
-**Personal academic system connected to TEC Digital.** Turns course materials into a navigable knowledge base and centralizes assignments, grades, announcements, and schedules. Integrates with TEC Brain to sync academic information and documents.
-
-`React` · `Vite` · `Python` · `SQLite` · `Docker` · `Coolify`
-
-### 🏋️ GymOS
-**Personal training operating system.** Brings together plan generation, deterministic progression, workout logging, history, and health context in a mobile-first experience with AI-assisted planning.
-
-`Next.js` · `React` · `Python` · `PostgreSQL` · `Supabase` · `OpenAI` · `Docker`
-
-> More products, websites, and case studies at [**alpizar.dev**](https://alpizar.dev).
-
-## GitHub Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/0-profile-details.svg">
-  <img alt="Jose Pablo Alpizar's contribution summary" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/0-profile-details.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
-  <img alt="Most used languages in repositories" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/1-repos-per-language.svg">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
-  <img alt="Most used languages in commits" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/2-most-commit-language.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/3-stats.svg">
-  <img alt="GitHub statistics" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/3-stats.svg">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/4-productive-time.svg">
-  <img alt="Most productive hours on GitHub" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/4-productive-time.svg">
-</picture>
-
-## Find Me Online
-
-- [Portafolio](https://alpizar.dev)
-- [GitHub](https://github.com/Alpizar28)
-- [LinkedIn](https://www.linkedin.com/in/jose-alpizar-3a9100323)
+<h3 align="center">Jose Pablo Alpizar · Computer Engineering @ TEC</h3>
+<p align="center">
+  <strong>Curious about computers. Driven to build.</strong><br>
+  Computer Architecture · Software Engineering · Applied AI<br>
+  Cartago, Costa Rica 🇨🇷 · <a href="https://alpizar.dev">alpizar.dev</a> · <a href="https://jokemtech.com">jokemtech.com</a> · <a href="https://www.linkedin.com/in/jose-pablo-alpizar">LinkedIn</a> · <a href="https://x.com/alpizardev">X</a>
+</p>
 
 ---
 
-<sub>Thanks for visiting my profile.</sub>
+### About
+
+My interest in technology started with **Minecraft** — at first it was just a game, then curiosity about how servers ran, how computers handled worlds, how hardware affected performance, and how systems connected behind the scenes. That curiosity eventually led me to study **Computer Engineering** at **Tecnológico de Costa Rica (TEC)**.
+
+My work centers on three areas:
+
+- **01 · Computer Architecture** — understanding hardware behavior, memory management, system constraints, and low-level performance.
+- **02 · Software Engineering** — designing reliable web platforms, operational business software, academic systems, and developer utilities.
+- **03 · Applied AI** — using AI pragmatically as an engineering tool to build useful, optimized software tailored to real needs.
+
+- **University & Lab:** Junior Software Engineer at **TEC Emprende Lab** · Electoral Prosecutor at **TEC**
+- **Commercial Work:** Co-Founder at **[Jokem Technologies](https://jokemtech.com)**
+
+---
+
+### Selected Work
+
+A balanced snapshot across commercial engineering, university systems, and indie / open-source software:
+
+#### Commercial Software
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **Jokem Technologies** | Custom operational software, digital workflows, and applied AI business systems built with real clients. | `TypeScript` · `Next.js` · `Python` · `PostgreSQL` | [jokemtech.com](https://jokemtech.com) |
+| **AgroOS** | Rice production management platform tracking field costs, cycle pricing, auditing, and role-based reports. | `Next.js` · `TypeScript` · `Supabase` · `PostgreSQL` | [agro.alpizar.dev](https://agro.alpizar.dev) |
+| **Los Olivos POS** | Touch-first restaurant point-of-sale, kitchen display, 98-product catalog, and sales reporting built for live operation. | `Next.js` · `TypeScript` · `PostgreSQL` · `Playwright` | — |
+
+#### University & Computer Systems
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **StudyOS** | Academic workspace connected with TEC Digital to structure course notes, schedules, grades, and deadlines. | `React` · `Vite` · `Python` · `SQLite` · `Docker` | [study.alpizar.dev](https://study.alpizar.dev) |
+| **AsociaCE** | Web platform built for the Computer Engineering Student Association at Tecnológico de Costa Rica. | `TypeScript` · `Next.js` · `Vercel` | [asocia-ce.vercel.app](https://asocia-ce.vercel.app) · [Repo](https://github.com/Alpizar28/AsociaCE) |
+| **MPointers** | Custom C++ smart-pointer memory management library and remote pointer server (Course project @ TEC). | `C++` · `Memory Management` · `Networking` | [Repo](https://github.com/Alpizar28/MPointers) |
+| **TecMediaFile** | C++ media storage system and custom data structures implementation (Data Structures & Algorithms II @ TEC). | `C++` · `Data Structures` | [Repo](https://github.com/Alpizar28/TecMediaFile) |
+| **TinySQLDb** | Lightweight custom SQL storage engine and query parser built from scratch in C#. | `C#` · `Storage Engine` | [Repo](https://github.com/Alpizar28/TinySQLDb) |
+
+#### Indie & Open Source
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **CambiaFiguritas** | Panini World Cup 2026 digital sticker tracker & nearby trade matcher (**2.5K+ visitors · 3.5K visits · ~10K views**). | `TypeScript` · `Firebase` · `Firestore` · `PWA` | [cambiafiguritas.web.app](https://cambiafiguritas.web.app) |
+| **GymOS** | Mobile-first personal training tracker with deterministic progression rules and AI-assisted workout planning. | `Next.js` · `Python` · `PostgreSQL` · `OpenAI` | — |
+| **TabRele** | Local-first Chrome browser orchestration for AI agents with real profile routing, tab reuse, and MCP support. | `Rust` · `MCP` · `CDP` · `Chromium` | [alpizar.dev/tabrele](https://alpizar.dev/tabrele) · [Repo](https://github.com/Alpizar28/tabrele) |
+
+---
+
+### Core Stack
+
+- **Systems & Languages:** `C++`, `C#`, `Rust`, `TypeScript`, `Python`, `SQL`
+- **Web & Frontend:** `Next.js`, `React`, `Tailwind CSS`, `Vite`, `PWA`
+- **Data, Infra & Testing:** `PostgreSQL`, `Supabase (RLS)`, `SQLite`, `Firebase`, `Docker`, `Coolify`, `Playwright`, `GitHub Actions`
+- **Applied AI & Tooling:** `OpenAI API`, `Model Context Protocol (MCP)`, `Chrome DevTools Protocol (CDP)`
+
+---
+
+### Education & Certifications
+
+- **Computer Engineering** · Tecnológico de Costa Rica (TEC) *(Feb 2024 – Aug 2029)*
+- **Web Services Fundamentals: Build Your Mini Social Network** · TEC — Credential `2025-DS-02-036`
+- **Introduction to Cybersecurity** · TEC — Credential `2025-DS-12-034`
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/0-profile-details.svg">
+    <img alt="Jose Pablo Alpizar's GitHub contribution summary" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/0-profile-details.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/3-stats.svg">
+    <img alt="GitHub statistics" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/3-stats.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <img alt="Most used languages in repositories" src="https://raw.githubusercontent.com/Alpizar28/Alpizar28/main/profile-summary-card-output/github/1-repos-per-language.svg" width="49%">
+  </picture>
+</p>
